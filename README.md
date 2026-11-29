@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner-synthwave.svg" alt="Abid Shaikh — Full-Stack Developer" width="100%" />
+<img src="/banner-synthwave.svg" alt="Abid Shaikh — Full-Stack Developer" width="100%" />
 
 <br/>
 
@@ -20,11 +20,11 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,mongodb,python&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,mongodb,python,git,github,postman,vscode&theme=dark&perline=14" alt="Tech stack" />
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" alt="Tools" />
+<img src="/dev-gitlog.svg" alt="Git commit history" width="100%" />
 
 </div>
 
